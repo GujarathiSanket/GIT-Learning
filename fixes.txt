@@ -1,3 +1,5 @@
 I am a file used to fix the bug
 
 Detected another bug
+
+I have found third bug 
