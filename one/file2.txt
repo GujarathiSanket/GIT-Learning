@@ -1,2 +1,4 @@
 this is my file2  for git course
 this is another file for my course
+
+Added some msg to the dashboard
